@@ -1,0 +1,16 @@
+name: Bug Report
+description: Report a reproducible bug or regression
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction
+    validations:
+      required: true

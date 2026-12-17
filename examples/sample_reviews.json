@@ -1,0 +1,5 @@
+[
+  {"id": "REV-1", "text": "The dashboard is not slow at all and feels smooth and reliable."},
+  {"id": "REV-2", "text": "Support response was not helpful and the mobile app crashes constantly."},
+  {"id": "REV-3", "text": "The data export runs on port 8080 and uses json payloads for configuration."}
+]
