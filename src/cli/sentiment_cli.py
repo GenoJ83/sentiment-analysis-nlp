@@ -5,6 +5,7 @@ import argparse
 import json
 import pathlib
 import sys
+from typing import Any
 
 from src.pipeline.sentiment_benchmark import NegationNaiveBayesClassifier, run_sentiment_benchmark
 
@@ -40,7 +41,7 @@ def main(argv: list[str] | None = None) -> int:
         run_sentiment_benchmark(n_per_class=180, save_model_path=str(mpath))
     clf = NegationNaiveBayesClassifier.load_json(mpath)
     items = json.loads(pathlib.Path(args.input).read_text(encoding="utf-8"))
-    results = []
+    results: list[dict[str, Any]] = []
     for idx, row in enumerate(items):
         text = row["text"] if isinstance(row, dict) else str(row)
         probs = clf.predict_proba(text)
